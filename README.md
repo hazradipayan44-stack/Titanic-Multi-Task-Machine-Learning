@@ -1,2 +1,2 @@
 # Titanic-Multi-Task-Machine-Learning
-Machine learning project covering Titanic survival, passenger class, and age prediction.
+A multi-task machine learning project exploring the Titanic dataset through survival classification, passenger class prediction, and passenger age regression.
